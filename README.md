@@ -17,4 +17,4 @@ Dois jogos medievais para celular em JavaScript puro, com Canvas, salvamento loc
 SQL · PostgreSQL · Python · TypeScript · JavaScript · React · ECharts · ComfyUI
 
 ### Contato
-[LinkedIn](https://www.linkedin.com/in/gustavo-antunes-borges-159977264) · [borges.gustavoantunes@gmail.com](mailto:borges.gustavoantunes@gmail.com)
+[LinkedIn](https://www.linkedin.com/in/gustavo-antunes-borges) · [borges.gustavoantunes@gmail.com](mailto:borges.gustavoantunes@gmail.com)
